@@ -1,0 +1,1 @@
+var e=`/1217/assets/cpu-Clep5Bvg.jpg`;export{e as t};
